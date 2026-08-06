@@ -94,7 +94,7 @@ public class PaymentWindowPage {
 
     // Получить информацию об оплате
 
-    public String getPaymentInfo(){
+    public String getPaymentInfo() {
 
         return driver.findElement(paymentInfo)
                 .getText();

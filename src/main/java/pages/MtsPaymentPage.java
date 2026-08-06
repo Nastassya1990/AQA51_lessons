@@ -46,14 +46,6 @@ public class MtsPaymentPage {
     private By sumField =
             By.id("connection-sum");
 
-    private By phoneInput =
-            By.id("connection-phone");
-
-    private By sumInput =
-            By.id("connection-sum");
-
-
-
 
 
     public MtsPaymentPage(WebDriver driver){
